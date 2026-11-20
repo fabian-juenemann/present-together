@@ -19,7 +19,7 @@ Checked on 2026-11-19.
 |---|---|
 | `python -m unittest discover -s tests -p "test_*.py"` | Pass: 28 tests, 19 for the PDF helpers and 9 for the CI entry point. |
 | `python scripts/ci_steps.py setup` and `rehearse` on Windows | Pass locally: all seven rehearsal steps; the preview stopped afterwards. |
-| Hosted CI runs of the new entry point (Linux, macOS, Windows) | Unchecked until the first push. |
+| Hosted CI runs of the new entry point (Linux, macOS, Windows) | Linux pass, macOS pass, Windows trial pass; run 44569599407, 2026-11-19, commit 5b70028. |
 
 ## Institution-agnostic academic use
 
@@ -41,7 +41,7 @@ The guide and skill were rewritten around competence-enhancing coaching: the age
 | Independent review of the whole change | Findings on the use boundary, question count, route consistency and overstated evidence were fixed, then reviewed again. |
 | Cold start with two different coding agents, given read-only tools and a fictitious overloaded talk | First runs: both gave a tool check, a short permitted-use check and the route, but both opened the slides before the check finished, and one did not ask for the core message. After tightening the first reply, a re-run asked for the core message but still opened the slides early and called graded use "fine". After a further fix, the final run left the slides closed, stated the boundary correctly and asked for the core message. It still reported being able to run code, which its read-only test setup did not allow. Instructions alone may not prevent agents from overstating their tools, so people should check these claims. |
 
-These are instruction checks with a small number of runs. They do not prove that every agent follows the skill, and the project has not been built end to end in every named tool. The Mermaid diagram in the README was not rendered locally.
+These are instruction checks with a small number of runs. They do not prove that every agent follows the skill, and the project has not been built end to end in every named tool. The Mermaid diagram then in the README was not rendered locally; the README now uses SVG pictures instead.
 
 ## Verify capabilities before recommending a tool
 

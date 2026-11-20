@@ -1,194 +1,189 @@
-<div align="center">
-
-<img src="docs/assets/social-preview.jpg" width="100%" alt="present-together: co-design interactive presentations with an AI agent, then build, test and host them. Risograph print in red, teal and blue: a row of raised arms, red human arms in patterned sleeves alternating with bare blue robot arms, each hand pinching one teal thread at a different height, so together they lift it into a curve that rises steeply like compound growth.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/present-together-header-dark.svg">
+  <img src="docs/assets/present-together-header-light.svg" width="100%" alt="present-together: a ready coached communication module for interactive talks, lectures and seminars, from scaled-thinking. Three-colour geometric emblem: a cobalt board holds a rising teal knotted curve, with five carmine audience pins along the base separated from the frame. Legend: person icon for You decide, checkbox for Your agent, knotted thread for Route and what you keep.">
+</picture>
 
 **Give better talks: an AI coaches you and builds the interactive parts.**
 
-For teachers and students preparing a talk, lecture or seminar.
+Linux & macOS tested, Windows trial · RAM: `◌ unchecked` · Browser chat or AI assistant · Apache-2.0 & CC BY 4.0
 
-[![checks](https://github.com/scaled-thinking/present-together/actions/workflows/checks.yml/badge.svg)](https://github.com/scaled-thinking/present-together/actions/workflows/checks.yml)
-[![you decide: message, activity, verdict](https://img.shields.io/badge/you_decide-message%2C_activity%2C_verdict-b51f33)](#how-it-works)
-[![your agent: any capable one](https://img.shields.io/badge/your_agent-any_capable_one-2f5bea)](#works-with-your-agent)
-[![you keep: your method card](https://img.shields.io/badge/you_keep-your_method_card-0e7c7b)](#one-talk-start-to-finish)
-[![licence: Apache-2.0 + CC BY 4.0](https://img.shields.io/badge/licence-Apache--2.0%20%2B%20CC%20BY%204.0-59636e)](NOTICE)
+[Start](#start-in-two-minutes) · [Example](#what-a-result-looks-like) · [How it works](#how-it-works) · [Limits](#honest-limits-and-unchecked-items) · [For teams and developers](#for-teams-and-developers)
 
-[Start here](#start-here) · [One talk, start to finish](#one-talk-start-to-finish) · [How it works](#how-it-works) · [Activity ideas](#activity-ideas) · [Setup and cost](#setup-and-cost) · [The included example](#the-included-example) · [Works with your agent](#works-with-your-agent)
+---
 
-</div>
+<a id="start-here"></a>
 
-## Start here
+## Start in two minutes
 
-Copy this into your **AI agent** and fill in the last line. An agent is an AI assistant that does
-work, not just chat: it opens your files, runs programs and checks the result.
+**present-together** is for teachers and students preparing a talk or lecture. You decide your message and activity; your agent (an AI that opens files and runs programs) coaches you, then builds and tests it. You keep a clearer talk and a method card: your note of the methods used. Copy this into your **AI chat or AI assistant** and fill in the last line:
 
 ```text
+Mode: coached
+
 Use https://github.com/scaled-thinking/present-together as your guide and follow its SKILL.md.
 Coach me so I get better at explaining my topic. Handle all the technical work yourself.
-Reply in my language.
+Explain each suggestion briefly and let me decide. Reply in my language.
 
 My talk (fill in what you know): topic, audience, length, what they should take away.
 ```
 
-The guide tells the agent to check its own tools first, and to open your material only after you
-have confirmed you may use it and said what your audience should remember
-([your first five minutes](docs/START-HERE.md#your-first-five-minutes)). "Let's brainstorm" is a
-fine start. You can say "shorter", "explain more" or "just do it" at any time.
+If your AI cannot open the link but can read files, download these files as a ZIP (**Code > Download ZIP**) and give it the unpacked folder.
 
-- **What you need:** coaching on your talk works in almost any AI chat. To build and test, use an
-  agent that can open files and run programs; it runs the commands, not you.
-  [Which tools work](skills/interactive-classroom-presentation/references/tools-and-models.md)
-  lists some.
-- **Cost:** the module is free, and the AI runs on your own subscription or your own API access.
-  Hosting a live activity is optional, and the agent shows you its cost and asks first.
-  scaled-thinking hosts nothing and runs nothing commercially.
-- **Your files** stay on your computer unless a step needs them elsewhere. They go to the AI
-  provider you chose, and the guide tells the agent to ask you before material goes to a service
-  that has not been used for it before. If you host a live activity that saves your audience's
-  answers, they are stored on the host you chose. scaled-thinking has no server that sees your files.
+**Set your own pace at any time.** Coached is the default; to change it for the session, type `Shorter`, `Explain more` or `Just do it` in your chat:
+- **Coached** *(default, nothing to type)* — asks for your view first at four key moments, names each method, explains why it works and adapts how deeply it explains to what you already know.
+- **`Shorter`** — less explanation.
+- **`Explain more`** — more depth on each method: why it works, how to use it and when it does not fit.
+- **`Just do it`** — skips the lesson when you are short on time and gives a one-sentence reason instead; your agent still asks before it reads your teaching files, spends money, publishes, deletes or stops anything (files, data or the hosting that keeps your activity online) or sends your material to a service it has not been used with before.
+
+**Before you start:**
+
+- **What you need:** Coaching works in almost any AI chat. Building and testing a live activity needs an AI assistant that can open files and run programs; it handles every technical step for you. The guide runs only while your agent uses it.
+- **Cost:** The module is free and runs on the AI you already have. Your AI provider may charge for its own plan, and building a live activity can need a paid AI assistant if yours cannot open files and run programs. Hosting a live activity online is optional and can cost money until it is stopped ([cost and stop control](#how-you-stay-in-charge)).
+- **Your data:** What you share goes only to the AI and services you choose. scaled-thinking has no server, so it never sees it. Your agent works in a separate project folder and keeps your original files unchanged. Your method card is a plain text file in your project folder. An optional private self-rating of your skills (the competence profile) is a plain text file in your home folder, kept apart from your project files, and never goes into your talk, slides or shared files; in a chat that cannot save files, your agent gives you the text to save yourself. If you host a live activity that stores audience votes, those answers stay on the host you chose.
 
 > [!IMPORTANT]
-> **Before you share files:** use this only for talks that are not graded or submitted, with your own material or material you may share. The agent checks this first; it is not institutional approval. [Academic use](docs/ACADEMIC-USE.md)
+> **Before you share files:** Use present-together only for talks that are not graded or submitted, with your own material or material you have permission to share. Your agent checks this before reading any file; that check is not institutional approval. [Academic use](docs/ACADEMIC-USE.md)
 
-## One talk, start to finish
+---
 
-Take Lea, a student giving a 15-minute talk on compound interest at her student finance club. It is
-not graded, and the slides are her own. They are full of formulas.
+## What a result looks like
 
-The agent first asks for her core message. Then it suggests a method called **predict, then reveal**:
-open with a question the audience will confidently get wrong. It builds a phone poll; everyone commits
-to a guess, and then the curve appears live.
+**Illustrative walkthrough (simulated room votes):** Take Lea, a student preparing a 15-minute talk on compound interest for a student finance club (ungraded, her own formula-heavy slides). Her agent asks for her core message first, then proposes **predict, then reveal**: open with a question the room will confidently underestimate, lock everyone's phone guess before revealing the curve, and explain the gap.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/reveal-dark.svg">
-  <img alt="Lea's opening question: what will 1,000 euros be worth after 30 years at 5% a year? Predict, reveal, explain. The chart shows 1,000 euros growing to 4,322 euros with interest on interest, against 2,500 euros if the interest is paid out and not reinvested." src="docs/assets/reveal-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/present-together-proof-dark.svg">
+  <img src="docs/assets/present-together-proof-light.svg" width="100%" alt="Illustrative walkthrough from present-together showing Lea's opening question: what will 1,000 euros be worth after 30 years at 5% a year? Left panel (1. You decide: lock room guesses, person icon): 28 simulated room votes lock at a middle guess of 2,600 euros (Under 2,000: 18%; 2,000 to 3,000 middle: 57%; 3,000 to 4,000: 18%; Over 4,000: 7%). Right panel (2. Live reveal: compound curve, knotted thread): the curve reveals 4,322 euros reinvested versus 2,500 euros paid out, a 1,722 euro gap above the locked guess of 2,600 euros. Footer: method kept: the room commits first, then sees the 1,722 euro gap. Simulated example; offline fallback.">
 </picture>
 
-Lea decides what to keep, rehearses, and leaves with her own
-[method card](skills/interactive-classroom-presentation/references/method-card-template.md) for the
-next talk. A teacher planning a lecture follows the same route.
+| Walkthrough step | Figures (simulated 28-vote example) | What happens in the room |
+|---|---|---|
+| **1. Room predicts, you lock** | Middle guess: **€2,600** (57% pick €2,000–€3,000) | Everyone commits on their phone before seeing any numbers. |
+| **2. Live curve reveals** | Reinvested: **€4,322** vs. paid out: **€2,500** | A **+€1,722 gap** above the room's middle guess makes compounding stick. |
+
+**Real worked example included in the repository:** The [Singularity seminar](docs/SINGULARITY-EXAMPLE.md) is a complete four-round live phone game weighing AI capability against human control. It is built and automatically tested on Linux and macOS ([verification record](docs/VERIFICATION.md#portable-ci-steps)) and comes with an offline PDF and PowerPoint version; its original small cloud server, now retired, came to an estimated [US$0.33 a day](docs/HOSTING.md#what-the-singularity-server-cost).
+
+---
 
 ## How it works
 
-present-together is a guide for your next talk, written as an agent skill: instructions your agent
-follows. Your agent sharpens the talk with you and builds an activity your audience takes part in.
-It does the technical work; on teaching, presenting and storytelling it explains and suggests, and
-you decide.
+> Competence-enhancing AI makes you more capable, not more dependent: it explains, you decide, and you keep what you learn.
+
+**present-together** is a coached work module (**Class A**). It builds three of the family's learning methods into preparing your talk:
+
+- **It asks before it tells** *(Socratic dialogue)* — four times (your core message, where the audience may struggle, your activity idea and your verdict on the first version), your agent asks for your view before making suggestions.
+- **You guess first** *(predict, then reveal)* — both when you name where the audience may struggle before your agent gives its view, and as a live activity format your agent can build for your room.
+- **You say it in your own words** *(active recall)* — the session ends with two or three reflection questions and your own method card (what you did, why it works, when it does not fit), so you can apply each method next time without AI.
+
+Every suggestion names its method; the [method cards](skills/interactive-classroom-presentation/references/methods.md) cite the research behind each one or label it *Practice*. See [what competence-enhancing means](https://github.com/scaled-thinking/scaled-thinking#what-competence-enhancing-means) for all five methods used across the family.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/competence-dark.svg">
-  <img alt="Competence-enhancing AI makes you more capable, not more dependent: it explains, you decide, and you keep what you learn." src="docs/assets/competence-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/present-together-route-dark.svg">
+  <img src="docs/assets/present-together-route-light.svg" width="100%" alt="One route (knotted thread), two roles across five stages: 1 Your talk, 2 Sharpen it, 3 An activity, 4 Build and try, 5 Rehearse. No coding needed; pace: Coached by default, Shorter, Explain more, Just do it. Top row (You decide, person icon): core message in one sentence; which changes you keep; first idea, then your pick; hosting approval and verdict on first version; method card in own words. Bottom row (Your agent does the technical work, checkbox icon): checks rights and reads material; 3 to 5 changes with methods named; 3 options: safe, unusual, no tech; builds and tests, cost first; real devices and offline fallback. Bottom bar (You keep, knotted thread): a clearer talk, a tested activity and your own method card for next time.">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/route-dark.svg">
-  <img alt="One route, two roles. Five steps: your talk, sharpen it, an activity, build and try, rehearse and reflect; at step 4 a feedback, fix and test loop ends ok. At each step you decide: your core message, which changes you keep, your activity, your verdict on the first version and your method card. Your agent does the technical work: it checks permitted use, names each method, offers three activity options, builds, tests and hosts with the cost stated first, and checks real devices with an offline fallback." src="docs/assets/route-light.svg" width="100%">
-</picture>
+| Stage | You decide | Your agent does | You keep |
+|---|---|---|---|
+| **1. Your talk** | Your core message in one sentence | Checks its tools and permitted use before reading files | Clear focus for the talk |
+| **2. Sharpen it** | Which suggested edits fit your own voice | Proposes 3–5 changes, each with a named method | Tighter narrative and named techniques |
+| **3. An activity** | Your first idea, then your chosen format | Offers 3 options: safe, unusual and zero-technology | Audience activity tied to your message |
+| **4. Build and try** | Hosting approval and verdict on the first version | Builds one complete interaction, tests it and states any hosting cost first | A working version you have tried yourself |
+| **5. Rehearse** | Your answers to the reflection questions and your method card in your own words | Rehearses on the intended devices and network with an offline fallback, then asks the reflection questions | Tested talk, offline fallback and reusable method card |
 
-The route is the short form of nine steps, from permitted use to reflection; the agent skips those
-you do not need ([the full route](docs/START-HERE.md#the-route)).
+The five stages are the short form of [nine steps](docs/START-HERE.md#the-route); your agent tells you which step you are in and skips those you do not need.
 
-<img src="docs/assets/icon-you.svg" width="14" height="14" alt="your view first"> **Four times**, the
-agent asks before it suggests: your core message, where the audience may struggle, your activity idea
-and your verdict on the first version. Otherwise it gets on with the work.
+### Activity formats you can pick
 
-**Every method has a name.** Each suggestion says what the method is called, why it works, how to use
-it and when it does not fit. The [method cards](skills/interactive-classroom-presentation/references/methods.md)
-cover message and story, slides and visuals, explaining a hard idea, attention and taking part, and the
-myths to avoid, such as the "10-minute attention span".
-
-**It adapts to what you know.** With an optional
-[competence profile](docs/START-HERE.md#your-competence-profile), the agent sets how deeply it explains
-in six areas. The profile stays on your computer and changes only when you say yes.
-
-**Say what you noticed; the agent finds the cause.** When you try the activity, "people won't know
-what to do" is enough ([feedback that helps](docs/START-HERE.md#feedback-that-helps)).
-
-## Activity ideas
-
-Start from one idea the audience may misunderstand, then ask what they could *do* to notice it. For
-your talk, the agent shows three options: **a safe one, an unusual one and one without technology**.
-
-| Format | Use it when | A sketch |
+| Format | Use it when | Concrete sketch |
 |---|---|---|
-| **Predict, then reveal** | the audience holds a likely misconception | Lea's €1,000 question. Or four charts of the same data: people pick the most convincing, then learn the axis tricks. |
-| **Sort or rank** | similar concepts are easily confused | Five to eight examples to place; the room sees where it agrees and disagrees. |
-| **Mark the visual** | the skill is reading evidence closely | People mark every sentence they trust in an unreliable narrator's passage; a class heat map shows where trust breaks. |
-| **Explore a simulation** | the idea is about cause and effect | Each person is a bacterium with a resistance card; after three rounds of "antibiotic", the room sees resistance spread. No technology needed. |
-| **Decide in a case** | an idea must be applied to a messy situation | Delegations with secret priorities agree on three treaty clauses in six minutes, then see what was actually signed. |
-| **Play a game with roles or resources** | the topic is about conflicting interests | The included Singularity seminar: two sides, four rounds and a debrief. |
-| **Weigh the arguments** | the goal is judging evidence and reasons | Vote, discuss, vote again, and compare before and after. |
+| **Predict, then reveal** | The room holds a likely misconception | Lea's €1,000 compound-interest poll, or four charts of the same data: people pick the most convincing, then learn the axis tricks. |
+| **Sort or rank** | Similar concepts are easily confused | Five to eight examples placed by the room, showing where people agree and where they split. |
+| **Mark the visual** | The skill is reading evidence closely | Participants mark every sentence they trust in an unreliable narrator's passage; a room heat map shows where trust breaks. |
+| **Explore a simulation** | The idea is about cause and effect | Each person is a bacterium with a resistance card; after three rounds of "antibiotic", the room sees resistance spread — zero technology required. |
+| **Decide in a case** | An idea must be applied to a messy situation | Delegations with secret priorities agree on three treaty clauses in six minutes, then see what was actually signed. |
+| **Play a game with roles or resources** | Conflicting interests or incentives drive the outcome | The included four-round Singularity seminar, weighing a race for AI capability against cooperation and human control. |
+| **Weigh the arguments** | The goal is judging evidence and reasons fairly | Vote, discuss, vote again and compare before and after. |
 
-Every participant gets a meaningful way to take part and an accessible alternative. Scores, teams,
-phones and servers are added only when they serve the learning goal.
-[The activity guide](skills/interactive-classroom-presentation/references/activity-design.md)
+Every participant gets a meaningful way to take part and an accessible alternative; scores, teams, phones and servers are added only when they serve the learning goal ([the activity guide](skills/interactive-classroom-presentation/references/activity-design.md)).
 
-## Setup and cost
+---
 
-The agent chooses the simplest setup that works and handles it for you.
+## How you stay in charge
 
-```mermaid
-flowchart LR
-    Q{"What does your<br/>activity need?"}:::you
-    Q -->|"nothing digital"| P["Paper, cards<br/>or movement"]:::agent
-    Q -->|"one screen"| L["One laptop,<br/>a file or a slide"]:::agent
-    Q -->|"people explore alone"| S["A static link<br/>no shared data"]:::agent
-    Q -->|"shared live results"| M["A hosted app<br/>managed or a small server"]:::agent
-    P --> F["Rehearsed, with an<br/>offline fallback"]:::evidence
-    L --> F
-    S --> F
-    M --> F
-    classDef you stroke:#b51f33,stroke-width:2px
-    classDef agent stroke:#2f5bea,stroke-width:2px
-    classDef evidence stroke:#0e7c7b,stroke-width:2px
+**People decide, agents do the work.** Every session follows five visible safeguards:
+
+1. **Fixed decision points:** Your core message, activity choice, hosting approval and final verdict stay with you.
+2. **No self-approval:** You give the verdict on the first version. Your agent tests what it builds and tells you what was tested and what was not. The guide tells it never to claim a test or deployment it could not run; in checks, agents still overstated their tools ([see the limits below](#honest-limits-and-unchecked-items)), so ask what was actually run.
+3. **Cost and stop control:** Before any paid hosting starts, your agent shows you the exact resources, the cost for the event and the cost if it is left running, and asks for your approval. A billing alert is a warning, not a hard spending cap. Your agent offers a reminder to stop hosting after the talk; before it stops or deletes anything, it checks the backup and names exactly what will go. Some charges, such as for storage or reserved addresses, can continue after hosting stops, so ask your agent to check for them when you stop hosting.
+4. **Plain-language undo:** You can turn down any suggested change. Your original files stay unchanged, your agent keeps a working version of the activity, and an offline fallback (PDF, slides or paper) is ready if the live part fails.
+5. **Unchecked stays visible:** The guide tells your agent to report only what it actually tried and to mark the rest as not tested. It keeps a short activity brief in your project folder with the decisions you agreed and what was and was not tested, so you can check the record yourself. On this page, open checks stay marked `◌ unchecked`.
+
+---
+
+## Honest limits and unchecked items
+
+**What present-together is not for:** Graded or submitted work, material your institution provided, material you may not share with your AI provider, or unattended one-click slide generation without your own judgement.
+
+| Area | Status | What is known today |
+|---|---|---|
+| Linux & macOS checks | `✓ ok` | The included Singularity example's tests (all 256 four-round choice paths), build, browser export and rehearsal passed on Linux and macOS in hosted run 44569599407 on 2026-11-19 (commit 5b70028). They run on every push; a Linux or macOS failure fails the workflow. These checks cover the included example, not the coaching. |
+| Windows check | `◌ unchecked` | The Windows job is still a trial: it passed once in the same hosted run, and a local run of the export and rehearsal steps passed the same day, but a Windows failure does not yet fail the workflow. |
+| Memory tier (RAM) | `◌ unchecked` | Measured tier (`8`, `16` or `32 GB RAM`) not yet recorded. |
+| Cloud hosting templates | `◌ unchecked` | The deployment scripts pass a syntax check; they have not yet been run on a new cloud machine. |
+| Class size and accessibility | `◌ unchecked` | Checks used synthetic participants and 20 phone-size views; they do not prove capacity for a whole class or accessibility conformance. Rehearse on the intended devices and network. |
+| Agents following the guide | `▲ problem` | In a few cold-start checks, agents opened slides before the permitted-use check had finished and overstated their own tools; after fixes, the final run kept to the boundary but still claimed it could run code. Verify key steps yourself. |
+
+---
+
+## For teams and developers
+
+<details>
+<summary>For teams and organisations — licence, privacy, vendor neutrality and academic rules</summary>
+
+- **Commercial and institutional use allowed:** Code, `SKILL.md` and prompt files are licensed under **Apache-2.0**; texts, teaching material and images under **CC BY 4.0**. Schools, universities, teams and companies may use, adapt and share this module under those terms.
+- **Zero telemetry and zero accounts:** No usage tracking, no scaled-thinking server and no account with scaled-thinking.
+- **Vendor-agnostic:** Coaching works in almost any AI chat; building works with any AI assistant or agent that can read and edit files, run code and test a preview. No single provider is required.
+- **Local rules:** Teams can keep a private rule note, outside the repository, based on the [institutional template](skills/interactive-classroom-presentation/references/institutions/TEMPLATE.md).
+- **Open local formats:** Notes, method cards, slides and web activities use open local formats (Markdown, HTML/CSS/JS, PDF, PPTX).
+- **Auditability:** The [verification record](docs/VERIFICATION.md) lists each check with its scope and date, including negative results.
+
+</details>
+
+<details>
+<summary>For developers and contributors — agent skill paths, architecture, example files and checks</summary>
+
+### Using the skill directly
+
+Paste the starter prompt above, or copy `skills/interactive-classroom-presentation/` into your agent's local skills directory ([common locations](skills/interactive-classroom-presentation/references/tools-and-models.md#how-agents-find-the-guide)). Your agent enters through [`AGENTS.md`](AGENTS.md) and [`skills/interactive-classroom-presentation/SKILL.md`](skills/interactive-classroom-presentation/SKILL.md).
+
+### Local setup and checks
+
+The included example needs Node.js 24 or later; the PDF and browser checks need Python 3.11 or later.
+
+```sh
+npm ci
+npm test
+npm run dev
+python -m pip install -r requirements-dev.txt
+python -m unittest discover -s tests -p "test_*.py"
 ```
 
-- **Cost before paying.** For anything paid, you see the exact resources, the cost for the event and the cost if it is left running. For scale: the example's small cloud server came to an estimated [US$0.33 a day](docs/HOSTING.md#what-the-singularity-server-cost).
-- **You might be asked to** sign in through a provider's own page, agree to a specific cost, or try the activity yourself. Never paste passwords or secret keys into the chat.
-- **No terminal work for you.** The agent handles commands, cloud settings and code. If its tools cannot do something, it says so and suggests the simplest way forward.
-- **Your computer.** The included example is built and tested automatically on Linux (a computer system like Windows or Mac) and on Mac, and passes on both. Windows: trial run, not yet confirmed (tested locally 2026-11-19). On any computer you can start with the coaching in a chat; before it builds anything, your agent checks the tools it has.
-- **After the event**, it can save the project to your own account and remind you to stop the hosting. [Hosting and costs](docs/HOSTING.md)
+Browser checks, exports and the CI entry point are described in [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md); hosted runs are listed under [checks](https://github.com/scaled-thinking/present-together/actions/workflows/checks.yml).
 
-## The included example
+### Standalone guarantee and links
 
-The Singularity seminar asks: *How can we maintain control over increasingly complex AI systems?*
-Participants make individual choices in a four-round game; the projection shows their sides'
-decisions, points and a separate control score, and the debrief connects it all to cooperation and
-safeguards.
+- **Standalone:** `present-together` works completely on its own; no other scaled-thinking module is required.
+- **Key documentation:** [`docs/START-HERE.md`](docs/START-HERE.md), [`docs/ACADEMIC-USE.md`](docs/ACADEMIC-USE.md), [`docs/HOSTING.md`](docs/HOSTING.md), [`docs/SINGULARITY-EXAMPLE.md`](docs/SINGULARITY-EXAMPLE.md), [`docs/RUN-A-SESSION.md`](docs/RUN-A-SESSION.md), [`docs/GAME-RULES.md`](docs/GAME-RULES.md), [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md), [`docs/VERIFICATION.md`](docs/VERIFICATION.md), [`SECURITY.md`](SECURITY.md).
+- **Method library:** [`methods.md`](skills/interactive-classroom-presentation/references/methods.md), [`activity-design.md`](skills/interactive-classroom-presentation/references/activity-design.md), [`method-card-template.md`](skills/interactive-classroom-presentation/references/method-card-template.md), [`tools-and-models.md`](skills/interactive-classroom-presentation/references/tools-and-models.md).
+- **Example materials:** the [PDF](presentation/Singularity_AI_2027.pdf), the [PowerPoint](presentation/Singularity_AI_2027.pptx) and the [speaker text](presentation/Speaker_Notes.md).
 
-The talk opens with a question
+### Contributing
 
-<img src="docs/images/presentation.png" width="100%" alt="Opening slide of the included example: &quot;How can we maintain control over increasingly complex AI systems?&quot;">
+Issues, method-card improvements and verified platform tests (especially a confirmed Windows run and a check on a new cloud machine) are welcome under the repository's open licences. Use the bug report template for problems you can reproduce, and read [`SECURITY.md`](SECURITY.md) before reporting a suspected vulnerability.
 
-The activity ends with visible results
+</details>
 
-<img src="docs/images/outcome.png" width="100%" alt="A results slide from the included example: two sides' choices over four rounds and a chart of AI capability against human control">
+---
 
-Borrow its patterns: visible context for each participant, individual choices, explained results,
-separate presenter and audience views, notes that follow the activity, and an offline fallback. Its
-teams, rounds and scores were choices for that seminar, not a template for yours.
-[More about the example](docs/SINGULARITY-EXAMPLE.md), with [PDF](presentation/Singularity_AI_2027.pdf)
-and [PowerPoint](presentation/Singularity_AI_2027.pptx)
+## Licence
 
-## Works with your agent
-
-The starter prompt is all your agent needs. It reads [`AGENTS.md`](AGENTS.md) and the
-[agent skill](skills/interactive-classroom-presentation/SKILL.md), which you can also copy into your
-agent's skills folder. A chat-only agent can still coach you on your message and activity idea; the
-skill tells it not to claim a build it has not run.
-[Tools and models](skills/interactive-classroom-presentation/references/tools-and-models.md) ·
-[Where things live](docs/DEVELOPMENT.md#where-things-live)
-
-## Learn more
-
-- [What to expect, step by step](docs/START-HERE.md)
-- [The agent skill](skills/interactive-classroom-presentation/SKILL.md) and [instructions for agents](AGENTS.md)
-- [Academic use](docs/ACADEMIC-USE.md) and [a template for private institutional rule notes](skills/interactive-classroom-presentation/references/institutions/TEMPLATE.md)
-- [The Singularity example](docs/SINGULARITY-EXAMPLE.md), its [operating guide](docs/RUN-A-SESSION.md) and [game rules](docs/GAME-RULES.md)
-- [Example code and checks](docs/DEVELOPMENT.md), [verification record](docs/VERIFICATION.md) and [security](SECURITY.md)
-
-Code, `SKILL.md` and prompt files use [Apache-2.0](LICENSE); texts, teaching material and images use
-[CC BY 4.0](LICENSE-CC-BY-4.0), as the [NOTICE](NOTICE) says. Every commit before the licence
-change, including version 1.0.0, stays under the MIT licence for whoever has it; that notice is kept
-in [LICENSE-MIT-PRIOR](LICENSE-MIT-PRIOR). Version 1.1.0 is the first release under the new terms.
-Third-party assets keep their own terms; see the [third-party notices](THIRD_PARTY_NOTICES.md). A
-licence does not override academic rules; see [academic use](docs/ACADEMIC-USE.md).
+Code, `SKILL.md` and prompt files are licensed under [Apache-2.0](LICENSE); texts, teaching material and images are licensed under [CC BY 4.0](LICENSE-CC-BY-4.0). Every commit before the licence change, including version 1.0.0, stays under MIT for whoever has it; that notice is kept in [LICENSE-MIT-PRIOR](LICENSE-MIT-PRIOR), and version 1.1.0 is the first release under the new terms. Third-party assets keep their own terms; see [NOTICE](NOTICE) and the [third-party notices](THIRD_PARTY_NOTICES.md). A licence does not override academic rules; see [academic use](docs/ACADEMIC-USE.md).

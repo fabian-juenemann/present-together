@@ -9,22 +9,28 @@
 
 Where each role appears:
 
-- **Badges** double as the legend: `you decide` carmine, `your agent` blue, `you keep` teal, then the
-  licence in grey.
-- **Pictures:** `route-*` is the main diagram (one route, two roles), `competence-*` the coaching
-  principle, `reveal-*` Lea's predict-then-reveal example (teal for interest on interest, grey for the
-  comparison). The social preview is the riso print.
+- **README pictures:** `present-together-header-*` is the header and carries the legend (person for
+  You decide, checkbox for Your agent, knotted thread for Route and what you keep),
+  `present-together-proof-*` Lea's predict-then-reveal example with simulated votes, and
+  `present-together-route-*` the main diagram (one route, two roles).
+- **Earlier pictures**, no longer shown in the README and kept in this folder: `route-*` (the earlier
+  route diagram), `competence-*` (the coaching principle) and `reveal-*` (the earlier version of Lea's
+  example: teal for interest on interest, grey for the comparison). The social preview
+  `social-preview.jpg` is the riso print.
 - **Icons:** a 14 px `icon-you.svg` marks the four moments where your view comes first
-  (`alt="your view first"`), in the README and in the route of `docs/START-HERE.md`.
-- **Mermaid:** role strokes on GitHub's theme fills (`README.md`, setup and cost); the sequence diagram
-  in `docs/START-HERE.md` groups its actors in transparent role tints.
+  (`alt="your view first"`), in the route of `docs/START-HERE.md`.
+- **Mermaid:** the sequence diagram in `docs/START-HERE.md` groups its actors in transparent role
+  tints.
 
 For new visuals:
 
-- Supply matching light and dark SVGs with the same geometry and wording, viewBox width 1100.
+- Supply matching light and dark SVGs with the same geometry and wording, viewBox width 880 (the
+  README pictures; the earlier pictures use 1100).
 - Font stack: `-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif`.
 - `role="img"`, a title and a description (a title suffices for an icon), full alt text where
   embedded, no metadata or editor attributes.
-- Colour never works alone: pair it with a label or icon. No coloured emoji, gradients or tinted
-  fills.
-- Preview both themes at 1100 and 830 px; keep PNG previews outside the repository.
+- Colour never works alone: pair it with a label or icon. No coloured emoji or gradients. The only
+  fills besides the page colour are the canon soft fill (`#f6f8fa`, dark `#161b22`) for panels and
+  bars and the light archive mat (`#ecebe5`) behind an illustration in the dark theme.
+- Preview both themes at desktop width (1280 px) and on phones at 390 px and 320 px; keep PNG
+  previews outside the repository.
