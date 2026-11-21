@@ -30,10 +30,10 @@ My talk (fill in what you know): topic, audience, length, what they should take 
 If your AI cannot open the link but can read files, download these files as a ZIP (**Code > Download ZIP**) and give it the unpacked folder.
 
 **Set your own pace at any time.** Coached is the default; to change it for the session, type `Shorter`, `Explain more` or `Just do it` in your chat:
-- **Coached** *(default, nothing to type)* — asks for your view first at four key moments, names each method, explains why it works and adapts how deeply it explains to what you already know.
-- **`Shorter`** — less explanation.
-- **`Explain more`** — more depth on each method: why it works, how to use it and when it does not fit.
-- **`Just do it`** — skips the lesson when you are short on time and gives a one-sentence reason instead; your agent still asks before it reads your teaching files, spends money, publishes, deletes or stops anything (files, data or the hosting that keeps your activity online) or sends your material to a service it has not been used with before.
+- **Coached** *(default, nothing to type)*: asks for your view first at four key moments, names each method, explains why it works and adapts how deeply it explains to what you already know.
+- **`Shorter`**: less explanation.
+- **`Explain more`**: more depth on each method: why it works, how to use it and when it does not fit.
+- **`Just do it`**: skips the lesson when you are short on time and gives a one-sentence reason instead; your agent still asks before it reads your teaching files, spends money, publishes, deletes or stops anything (files, data or the hosting that keeps your activity online) or sends your material to a service it has not been used with before.
 
 **Before you start:**
 
@@ -70,9 +70,9 @@ If your AI cannot open the link but can read files, download these files as a ZI
 
 **present-together** is a coached work module (**Class A**). It builds three of the family's learning methods into preparing your talk:
 
-- **It asks before it tells** *(Socratic dialogue)* — four times (your core message, where the audience may struggle, your activity idea and your verdict on the first version), your agent asks for your view before making suggestions.
-- **You guess first** *(predict, then reveal)* — both when you name where the audience may struggle before your agent gives its view, and as a live activity format your agent can build for your room.
-- **You say it in your own words** *(active recall)* — the session ends with two or three reflection questions and your own method card (what you did, why it works, when it does not fit), so you can apply each method next time without AI.
+- **It asks before it tells** *(Socratic dialogue)*: four times (your core message, where the audience may struggle, your activity idea and your verdict on the first version), your agent asks for your view before making suggestions.
+- **You guess first** *(predict, then reveal)*: both when you name where the audience may struggle before your agent gives its view, and as a live activity format your agent can build for your room.
+- **You say it in your own words** *(active recall)*: the session ends with two or three reflection questions and your own method card (what you did, why it works, when it does not fit), so you can apply each method next time without AI.
 
 Every suggestion names its method; the [method cards](skills/interactive-classroom-presentation/references/methods.md) cite the research behind each one or label it *Practice*. See [what competence-enhancing means](https://github.com/scaled-thinking/scaled-thinking#what-competence-enhancing-means) for all five methods used across the family.
 
@@ -98,7 +98,7 @@ The five stages are the short form of [nine steps](docs/START-HERE.md#the-route)
 | **Predict, then reveal** | The room holds a likely misconception | Lea's €1,000 compound-interest poll, or four charts of the same data: people pick the most convincing, then learn the axis tricks. |
 | **Sort or rank** | Similar concepts are easily confused | Five to eight examples placed by the room, showing where people agree and where they split. |
 | **Mark the visual** | The skill is reading evidence closely | Participants mark every sentence they trust in an unreliable narrator's passage; a room heat map shows where trust breaks. |
-| **Explore a simulation** | The idea is about cause and effect | Each person is a bacterium with a resistance card; after three rounds of "antibiotic", the room sees resistance spread — zero technology required. |
+| **Explore a simulation** | The idea is about cause and effect | Each person is a bacterium with a resistance card; after three rounds of "antibiotic", the room sees resistance spread, with zero technology required. |
 | **Decide in a case** | An idea must be applied to a messy situation | Delegations with secret priorities agree on three treaty clauses in six minutes, then see what was actually signed. |
 | **Play a game with roles or resources** | Conflicting interests or incentives drive the outcome | The included four-round Singularity seminar, weighing a race for AI capability against cooperation and human control. |
 | **Weigh the arguments** | The goal is judging evidence and reasons fairly | Vote, discuss, vote again and compare before and after. |
@@ -137,7 +137,7 @@ Every participant gets a meaningful way to take part and an accessible alternati
 ## For teams and developers
 
 <details>
-<summary>For teams and organisations — licence, privacy, vendor neutrality and academic rules</summary>
+<summary>For teams and organisations: licence, privacy, vendor neutrality and academic rules</summary>
 
 - **Commercial and institutional use allowed:** Code, `SKILL.md` and prompt files are licensed under **Apache-2.0**; texts, teaching material and images under **CC BY 4.0**. Schools, universities, teams and companies may use, adapt and share this module under those terms.
 - **Zero telemetry and zero accounts:** No usage tracking, no scaled-thinking server and no account with scaled-thinking.
@@ -149,7 +149,7 @@ Every participant gets a meaningful way to take part and an accessible alternati
 </details>
 
 <details>
-<summary>For developers and contributors — agent skill paths, architecture, example files and checks</summary>
+<summary>For developers and contributors: agent skill paths, architecture, example files and checks</summary>
 
 ### Using the skill directly
 
