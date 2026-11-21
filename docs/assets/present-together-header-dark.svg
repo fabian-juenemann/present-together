@@ -15,7 +15,7 @@
   <text x="156.0" y="188.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" fill="#7c9cff" font-weight="700">Your agent</text>
   <path d="M271.0,187.5 h3.4 a2,2 0 0 0 1.4,-0.6 l4.6,-4.6 a3.5,3.5 0 1 0 -5.0,0 l4.6,4.6 a2,2 0 0 0 1.4,0.6 h3.6" fill="none" stroke="#2fb8b0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="292.0" y="188.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" fill="#2fb8b0" font-weight="700">Route &amp; what you keep</text>
-  <rect x="572" y="20" width="308" height="176" rx="2" fill="#ecebe5" stroke="#3d444d" stroke-width="1"/>
+  <rect x="572" y="20" width="307.5" height="176" rx="2" fill="#ecebe5" stroke="#3d444d" stroke-width="1"/>
   <line x1="612" y1="38" x2="612" y2="162" stroke="#2f5bea" stroke-width="2.8"/>
   <line x1="840" y1="38" x2="840" y2="162" stroke="#2f5bea" stroke-width="2.8"/>
   <rect x="612" y="38" width="228" height="90" rx="2" fill="none" stroke="#2f5bea" stroke-width="2.4"/>

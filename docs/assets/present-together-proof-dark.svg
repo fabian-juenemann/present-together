@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 436" width="880" height="436" role="img" aria-labelledby="title desc">
   <title id="title">Illustrative walkthrough: Predict, then reveal (Lea's compound-interest poll, simulated votes)</title>
-  <desc id="desc">Illustrative walkthrough from present-together showing Lea's opening question: what will 1,000 euros be worth after 30 years at 5% a year? Left panel (1. You decide: lock room guesses, person icon): 28 simulated room votes lock at a middle guess of 2,600 euros (Under 2,000: 18%; 2,000 to 3,000 middle: 57%; 3,000 to 4,000: 18%; Over 4,000: 7%). Right panel (2. Live reveal: compound curve, knotted thread): the curve reveals 4,322 euros reinvested versus 2,500 euros paid out, a 1,722 euro gap above the locked guess of 2,600 euros. Footer: method kept: the room commits first, then sees the 1,722 euro gap. Simulated example; offline fallback.</desc>
+  <desc id="desc">Illustrative walkthrough from present-together showing Lea's opening question: what will 1,000 euros be worth after 30 years at 5% a year? Left panel (1. You decide: lock room guesses, person icon): 28 simulated room votes cluster in 2,000 to 3,000 euros (illustrative median 2,600 euros) (Under 2,000: 18%; 2,000 to 3,000 middle: 57%; 3,000 to 4,000: 18%; Over 4,000: 7%). Right panel (2. Live reveal: compound curve, knotted thread): the curve reveals 4,322 euros reinvested versus 2,500 euros paid out, a 1,722 euro gap above the locked guess of 2,600 euros. Footer: method kept: the room commits first, then sees the 1,722 euro gap. Simulated example; offline fallback.</desc>
   <rect x="0" y="0" width="880" height="436" fill="#0d1117"/>
-  <rect x="0" y="6" width="880" height="424" rx="2" fill="#161b22" stroke="#3d444d" stroke-width="1"/>
+  <rect x="0.5" y="6" width="879" height="424" rx="2" fill="#161b22" stroke="#3d444d" stroke-width="1"/>
   <line x1="0" y1="6" x2="880" y2="6" stroke="#f0f6fc" stroke-width="2.5"/>
   <text x="24.0" y="36.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#9198a1" font-weight="700" letter-spacing="0.9">ILLUSTRATIVE WALKTHROUGH  ·  PREDICT, THEN REVEAL</text>
   <text x="856.0" y="36.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#9198a1" text-anchor="end">Simulated votes (28)</text>
@@ -28,7 +28,7 @@
   <rect x="24" y="292" width="336" height="10" rx="1" fill="#0d1117" stroke="#3d444d" stroke-width="1"/>
   <rect x="24" y="292" width="23.5" height="10" rx="1" fill="#9198a1"/>
   <line x1="24" y1="334" x2="360" y2="334" stroke="#ff6470" stroke-width="2"/>
-  <text x="24.0" y="360.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" fill="#f0f6fc">Locked room middle guess:</text>
+  <text x="24.0" y="360.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" fill="#f0f6fc">Illustrative median (in range):</text>
   <text x="360.0" y="360.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16" fill="#ff6470" font-weight="700" text-anchor="end">€2,600</text>
   <path d="M411.0,119.5 h3.4 a2,2 0 0 0 1.4,-0.6 l4.6,-4.6 a3.5,3.5 0 1 0 -5.0,0 l4.6,4.6 a2,2 0 0 0 1.4,0.6 h3.6" fill="none" stroke="#2fb8b0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="432.0" y="120.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" fill="#2fb8b0" font-weight="700" letter-spacing="0.6">2. LIVE REVEAL: COMPOUND CURVE</text>

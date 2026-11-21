@@ -39,10 +39,10 @@ If your AI cannot open the link but can read files, download these files as a ZI
 
 - **What you need:** Coaching works in almost any AI chat. Building and testing a live activity needs an AI assistant that can open files and run programs; it handles every technical step for you. The guide runs only while your agent uses it.
 - **Cost:** The module is free and runs on the AI you already have. Your AI provider may charge for its own plan, and building a live activity can need a paid AI assistant if yours cannot open files and run programs. Hosting a live activity online is optional and can cost money until it is stopped ([cost and stop control](#how-you-stay-in-charge)).
-- **Your data:** What you share goes only to the AI and services you choose. scaled-thinking has no server, so it never sees it. Your agent works in a separate project folder and keeps your original files unchanged. Your method card is a plain text file in your project folder. An optional private self-rating of your skills (the competence profile) is a plain text file in your home folder, kept apart from your project files, and never goes into your talk, slides or shared files; in a chat that cannot save files, your agent gives you the text to save yourself. If you host a live activity that stores audience votes, those answers stay on the host you chose.
+- **Your data:** What you share goes only to the AI and services you choose. scaled-thinking has no server, so it never sees it. Your agent works in a separate project folder and keeps your original files unchanged. Your method card is a plain text file in your project folder. An optional private self-rating of your skills (the competence profile) is a plain text file in your home folder, kept apart from your project files, and never goes into your talk, slides or shared files; in a chat that cannot save files, your agent gives you the text to save yourself. If you host a live activity that stores audience votes, those answers are stored on the host you chose by default; in the included example, the moderator can also export votes and keep database backups separately.
 
 > [!IMPORTANT]
-> **Before you share files:** Use present-together only for talks that are not graded or submitted, with your own material or material you have permission to share. Your agent checks this before reading any file; that check is not institutional approval. [Academic use](docs/ACADEMIC-USE.md)
+> **Before you share files:** Use present-together only for talks that are not graded or submitted, with your own material or permitted third-party material, excluding institution-provided teaching material even with permission, and following your course and tool rules. Your agent checks this before reading any file; that check is not institutional approval. [Academic use](docs/ACADEMIC-USE.md)
 
 ---
 
@@ -52,13 +52,13 @@ If your AI cannot open the link but can read files, download these files as a ZI
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/present-together-proof-dark.svg">
-  <img src="docs/assets/present-together-proof-light.svg" width="100%" alt="Illustrative walkthrough from present-together showing Lea's opening question: what will 1,000 euros be worth after 30 years at 5% a year? Left panel (1. You decide: lock room guesses, person icon): 28 simulated room votes lock at a middle guess of 2,600 euros (Under 2,000: 18%; 2,000 to 3,000 middle: 57%; 3,000 to 4,000: 18%; Over 4,000: 7%). Right panel (2. Live reveal: compound curve, knotted thread): the curve reveals 4,322 euros reinvested versus 2,500 euros paid out, a 1,722 euro gap above the locked guess of 2,600 euros. Footer: method kept: the room commits first, then sees the 1,722 euro gap. Simulated example; offline fallback.">
+  <img src="docs/assets/present-together-proof-light.svg" width="100%" alt="Illustrative walkthrough from present-together showing Lea's opening question: what will 1,000 euros be worth after 30 years at 5% a year? Left panel (1. You decide: lock room guesses, person icon): 28 simulated room votes cluster in the 2,000 to 3,000 euro range (Under 2,000: 18%; 2,000 to 3,000 middle: 57%; 3,000 to 4,000: 18%; Over 4,000: 7%), with an illustrative assumed median of 2,600 euros. Right panel (2. Live reveal: compound curve, knotted thread): the curve reveals 4,322 euros reinvested versus 2,500 euros paid out, a 1,722 euro gap above the illustrative 2,600 euro guess. Footer: method kept: the room commits first, then sees the +1,722 euro gap. Simulated example; offline fallback.">
 </picture>
 
 | Walkthrough step | Figures (simulated 28-vote example) | What happens in the room |
 |---|---|---|
-| **1. Room predicts, you lock** | Middle guess: **€2,600** (57% pick €2,000–€3,000) | Everyone commits on their phone before seeing any numbers. |
-| **2. Live curve reveals** | Reinvested: **€4,322** vs. paid out: **€2,500** | A **+€1,722 gap** above the room's middle guess makes compounding stick. |
+| **1. Room predicts, you lock** | Majority range: **€2,000–€3,000** (57%; illustrative median assumed at **€2,600**) | Everyone commits on their phone before seeing any numbers. |
+| **2. Live curve reveals** | Reinvested: **€4,322** vs. paid out: **€2,500** | A **+€1,722 gap** above the illustrative €2,600 guess makes compounding stick. |
 
 **Real worked example included in the repository:** The [Singularity seminar](docs/SINGULARITY-EXAMPLE.md) is a complete four-round live phone game weighing AI capability against human control. It is built and automatically tested on Linux and macOS ([verification record](docs/VERIFICATION.md#portable-ci-steps)) and comes with an offline PDF and PowerPoint version; its original small cloud server, now retired, came to an estimated [US$0.33 a day](docs/HOSTING.md#what-the-singularity-server-cost).
 
@@ -74,7 +74,7 @@ If your AI cannot open the link but can read files, download these files as a ZI
 - **You guess first** *(predict, then reveal)*: both when you name where the audience may struggle before your agent gives its view, and as a live activity format your agent can build for your room.
 - **You say it in your own words** *(active recall)*: the session ends with two or three reflection questions and your own method card (what you did, why it works, when it does not fit), so you can apply each method next time without AI.
 
-Every suggestion names its method; the [method cards](skills/interactive-classroom-presentation/references/methods.md) cite the research behind each one or label it *Practice*. See [what competence-enhancing means](https://github.com/scaled-thinking/scaled-thinking#what-competence-enhancing-means) for all five methods used across the family.
+Every suggestion names its method; the [method cards](skills/interactive-classroom-presentation/references/methods.md) cite the research behind each one or label it *Practice* or *Standard*. See [what competence-enhancing means](https://github.com/scaled-thinking/scaled-thinking#what-competence-enhancing-means) for all five methods used across the family.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/present-together-route-dark.svg">
@@ -162,9 +162,14 @@ The included example needs Node.js 24 or later; the PDF and browser checks need 
 ```sh
 npm ci
 npm test
-npm run dev
 python -m pip install -r requirements-dev.txt
 python -m unittest discover -s tests -p "test_*.py"
+```
+
+Start the local preview server in a separate terminal:
+
+```sh
+npm run dev
 ```
 
 Browser checks, exports and the CI entry point are described in [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md); hosted runs are listed under [checks](https://github.com/scaled-thinking/present-together/actions/workflows/checks.yml).
