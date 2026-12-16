@@ -26,4 +26,4 @@ ready
 Apache-2.0 for code, `SKILL.md` and prompt files; CC BY 4.0 for texts, teaching material and images. Every commit before the licence change, including version 1.0.0, stays under MIT, and third-party material keeps its own terms (see NOTICE).
 
 ## Link
-https://github.com/scaled-thinking/present-together
+https://github.com/fabian-juenemann/present-together

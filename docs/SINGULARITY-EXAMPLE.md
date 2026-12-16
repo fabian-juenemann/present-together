@@ -35,7 +35,7 @@ The original server has been retired. These are reusable files, not a maintained
 Use Node 24 or later:
 
 ```sh
-git clone https://github.com/scaled-thinking/present-together.git
+git clone https://github.com/fabian-juenemann/present-together.git
 cd present-together
 npm ci
 npm test

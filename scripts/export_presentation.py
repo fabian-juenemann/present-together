@@ -12,7 +12,7 @@ EDITION = os.environ.get('DECK_EDITION', 'V9')
 OUT = ROOT / 'output' / 'slides'
 PUBLIC = ROOT / 'presentation'
 BASE = os.environ.get('QA_BASE', 'http://127.0.0.1:8787')
-LIVE = os.environ.get('PUBLIC_URL', 'https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally')
+LIVE = os.environ.get('PUBLIC_URL', 'https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally')
 
 async def main():
     OUT.mkdir(parents=True, exist_ok=True)

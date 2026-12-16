@@ -18,7 +18,7 @@ from scripts import pdf_support as pdf
 ROOT = Path(__file__).resolve().parents[1]
 PRESENTATION = ROOT / "presentation" / "Singularity_AI_2027.pdf"
 TITLE = "Singularity: How can we maintain control over increasingly complex AI systems?"
-LIVE = "https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally"
+LIVE = "https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally"
 # Mirrors the local-user-path rule in scripts/check_public_package.py, which runs on import;
 # split so this file does not itself match the rule. Keep both in step.
 LOCAL_PATH_RULE = re.compile(r"[A-Z]:[/\\]Us" r"ers[/\\]", re.I)

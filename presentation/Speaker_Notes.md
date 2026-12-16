@@ -1,6 +1,6 @@
 # Singularity - Speaking Notes
 
-Game setup or configured deployment: https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+Game setup or configured deployment: https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
 
 The moderator alone controls the shared slides and game. Open "4 speakers" in that console and give each speaker their private notes link. Their page shows only their own slides and cannot change the projection. Each speaker can download their own PDF.
 
@@ -43,7 +43,7 @@ LICENSE: https://unsplash.com/license
 Illustrative infrastructure, not a named AI lab or incident.
 
 LIVE
-https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
 
 ## 02 / AI 2027: when AI builds the next AI.
 
@@ -71,7 +71,7 @@ SOURCES
 Kokotajlo, D., Alexander, S., Larsen, T., Lifland, E., & Dean, R. (2025, April 3). AI 2027. https://ai-2027.com/
 
 LIVE
-https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
 
 ## 03 / AGI, ASI and singularity.
 
@@ -97,7 +97,7 @@ SOURCES
 Kokotajlo, D., Alexander, S., Larsen, T., Lifland, E., & Dean, R. (2025, April 3). AI 2027. https://ai-2027.com/
 
 LIVE
-https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
 
 ## 04 / People must be able to stop the AI.
 
@@ -123,7 +123,7 @@ SOURCES
 Tabassi, E. (2023). Artificial intelligence risk management framework (AI RMF 1.0) (NIST AI 100-1). National Institute of Standards and Technology. https://doi.org/10.6028/NIST.AI.100-1
 
 LIVE
-https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
 
 ## 05 / Two endings in AI 2027.
 
@@ -151,7 +151,7 @@ SOURCES
 Kokotajlo, D., Alexander, S., Larsen, T., Lifland, E., & Dean, R. (2025, April 3). AI 2027. https://ai-2027.com/
 
 LIVE
-https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
 
 ## 06 / Less time between each breakthrough.
 
@@ -180,7 +180,7 @@ LICENSE: https://unsplash.com/license
 Illustrative infrastructure, not a named AI lab or incident.
 
 LIVE
-https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
 
 ## 07 / Copying AI: Anthropic reports attacks.
 
@@ -210,7 +210,7 @@ LICENSE: https://unsplash.com/license
 Illustrative infrastructure, not a named AI lab or incident.
 
 LIVE
-https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
 
 ## 08 / Release before safety checks?
 
@@ -240,7 +240,7 @@ Hursthouse, R., & Pettigrove, G. (2026). Virtue ethics. In E. N. Zalta & U. Node
 Sinnott-Armstrong, W. (2023). Consequentialism. In E. N. Zalta & U. Nodelman (Eds.), The Stanford encyclopedia of philosophy (Fall 2023 ed.). Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/archives/fall2023/entries/consequentialism/
 
 LIVE
-https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
 
 ## 09 / Your prisoner’s dilemma.
 
@@ -272,7 +272,7 @@ SOURCES
 Kuhn, S. (2026). Prisoner’s dilemma. In E. N. Zalta & U. Nodelman (Eds.), The Stanford encyclopedia of philosophy (Spring 2026 ed.). Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/archives/spr2026/entries/prisoner-dilemma/
 
 LIVE
-https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
 
 ## 10 / Your side decides.
 
@@ -353,7 +353,7 @@ DO: Name who finished ahead and whether control reached 65. Use the actual class
 NEXT: The game shows why cooperation is difficult. Speaker 4 will now explain what could help us maintain control.
 
 LIVE
-https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
 
 ## 11 / Make cooperation safer than racing.
 
@@ -386,7 +386,7 @@ Kuhn, S. (2026). Prisoner’s dilemma. In E. N. Zalta & U. Nodelman (Eds.), The 
 Tabassi, E. (2023). Artificial intelligence risk management framework (AI RMF 1.0) (NIST AI 100-1). National Institute of Standards and Technology. https://doi.org/10.6028/NIST.AI.100-1
 
 LIVE
-https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
 
 ## 12 / Who controls your future?
 
@@ -426,7 +426,7 @@ SOURCE: https://svs.gsfc.nasa.gov/30876/
 Earth at night in 2016; not a map of AI compute.
 
 LIVE
-https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
 
 ## 13 / References (1/3)
 
@@ -449,7 +449,7 @@ Hursthouse, R., & Pettigrove, G. (2026). Virtue ethics. In E. N. Zalta & U. Node
 Kokotajlo, D., & Lifland, E. (2025, April). Takeoff forecast. AI 2027. https://ai-2027.com/research/takeoff-forecast
 
 LIVE
-https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
 
 ## 14 / References (2/3)
 
@@ -472,7 +472,7 @@ NASA’s Goddard Space Flight Center. (2017, April 25). Black Marble 2016 [Satel
 Sinnott-Armstrong, W. (2023). Consequentialism. In E. N. Zalta & U. Nodelman (Eds.), The Stanford encyclopedia of philosophy (Fall 2023 ed.). Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/archives/fall2023/entries/consequentialism/
 
 LIVE
-https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
 
 ## 15 / References (3/3)
 
@@ -494,7 +494,7 @@ Trump, D. J. (2026, September 4). Remarks on signing executive orders to promote
 Vick, T. (n.d.). [Photograph of server racks]. Unsplash. https://unsplash.com/photos/M5tzZtFCOfs
 
 LIVE
-https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
 
 ## 16 / Worked example — round result
 
@@ -514,7 +514,7 @@ SOURCES
 Kokotajlo, D., Alexander, S., Larsen, T., Lifland, E., & Dean, R. (2025, April 3). AI 2027. https://ai-2027.com/
 
 LIVE
-https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
 
 ## 17 / Worked example — overall outcome
 
@@ -534,4 +534,4 @@ SOURCES
 Kokotajlo, D., Alexander, S., Larsen, T., Lifland, E., & Dean, R. (2025, April 3). AI 2027. https://ai-2027.com/
 
 LIVE
-https://github.com/scaled-thinking/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally
+https://github.com/fabian-juenemann/present-together/blob/main/docs/SINGULARITY-EXAMPLE.md#run-locally

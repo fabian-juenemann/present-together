@@ -20,7 +20,7 @@ Linux & macOS tested, Windows trial · RAM: `◌ unchecked` · Browser chat or A
 ```text
 Mode: coached
 
-Use https://github.com/scaled-thinking/present-together as your guide and follow its SKILL.md.
+Use https://github.com/fabian-juenemann/present-together as your guide and follow its SKILL.md.
 Coach me so I get better at explaining my topic. Handle all the technical work yourself.
 Explain each suggestion briefly and let me decide. Reply in my language.
 
@@ -74,7 +74,7 @@ If your AI cannot open the link but can read files, download these files as a ZI
 - **You guess first** *(predict, then reveal)*: both when you name where the audience may struggle before your agent gives its view, and as a live activity format your agent can build for your room.
 - **You say it in your own words** *(active recall)*: the session ends with two or three reflection questions and your own method card (what you did, why it works, when it does not fit), so you can apply each method next time without AI.
 
-Every suggestion names its method; the [method cards](skills/interactive-classroom-presentation/references/methods.md) cite the research behind each one or label it *Practice* or *Standard*. See [what competence-enhancing means](https://github.com/scaled-thinking/scaled-thinking#what-competence-enhancing-means) for all five methods used across the family.
+Every suggestion names its method; the [method cards](skills/interactive-classroom-presentation/references/methods.md) cite the research behind each one or label it *Practice* or *Standard*. See [what competence-enhancing means](https://github.com/fabian-juenemann/fabian-juenemann#what-competence-enhancing-means) for all five methods used across the family.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/present-together-route-dark.svg">
@@ -172,7 +172,7 @@ Start the local preview server in a separate terminal:
 npm run dev
 ```
 
-Browser checks, exports and the CI entry point are described in [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md); hosted runs are listed under [checks](https://github.com/scaled-thinking/present-together/actions/workflows/checks.yml).
+Browser checks, exports and the CI entry point are described in [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md); hosted runs are listed under [checks](https://github.com/fabian-juenemann/present-together/actions/workflows/checks.yml).
 
 ### Standalone guarantee and links
 
